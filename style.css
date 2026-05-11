@@ -1,0 +1,29 @@
+img {
+    border: 5px solid rgb(204, 181, 226);
+    border-radius: 30px;
+    padding: 25px;
+    width: 50%;
+
+}
+
+*{
+    box-sizing: border-box;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 30%;
+    border: 2px solid black;
+    justify-content: center;
+    gap:2px;
+}
+
+
+
+@media screen and (min-width: 600px){
+    .grid{
+        grid-template-columns:45% 45%;
+    }
+
+
+}
